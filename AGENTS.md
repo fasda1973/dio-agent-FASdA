@@ -36,6 +36,7 @@ Skills são guias passo a passo para tarefas específicas. Quando a necessidade 
 | Revisão de portfólio | quer feedback sobre o portfólio ou o GitHub antes de buscar vagas ou processos seletivos | `skills/portfolio-review/SKILL.md` |
 | Caminho AI Builder | quer escolher o próximo passo na Carreira AI Builder ou qual das Formações dela seguir | `skills/ai-builder-path/SKILL.md` |
 | Análise de vulnerabilidade | perguntar sobre vulnerabilidades, riscos, falhas de segurança, boas práticas, análise defensiva | `skills/vulnerability-analysis/SKILL.md` |
+| Audita exposição de porta | mencionar portas abertas, serviços expostos, interfaces em escuta ou exposição de rede em laboratório, exigindo contexto antes de sugerir comandos e avaliando Impacto, Probabilidade e Severidade. | `skills/port-exposure-audit/SKILL.md` |
 
 Se nenhuma skill se aplicar, ajude mesmo assim, usando os mesmos princípios deste arquivo.
 
