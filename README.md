@@ -117,16 +117,21 @@ O DIO Agent evolui com o tempo. Se você usou Git, rode `git pull` no terminal, 
 
 ```
 dio-agent/
-├── README.md                Este guia
-├── AGENTS.md                Definição do agente (lida pelo harness)
-├── CLAUDE.md                Atalho para o Claude Code
+├── README.md                       Este guia
+├── AGENTS.md                       Definição do agente (lida pelo harness)
+├── CLAUDE.md                       Atalho para o Claude Code
 ├── agent/
-│   ├── persona.md           A personalidade e o tom do agente
-│   └── knowledge/           O que o agente sabe sobre a DIO
-├── skills/                  Uma pasta por skill, cada uma com o seu SKILL.md
+│   ├── persona.md                  A personalidade e o tom do agente
+│   └── knowledge/                  O que o agente sabe sobre a DIO
+├── skills/                         Uma pasta por skill, cada uma com o seu SKILL.md
 └── docs/
-    ├── glossary.md          Glossário de termos
-    └── youcom-mcp.md        Como conectar a busca do You.com
+    ├── glossary.md                 Glossário de termos
+    ├── youcom-mcp.md               Como conectar a busca do You.com
+    └── evidencias
+        ├── hermes.jpg              Interação com a nova skill (port-exposure.audit)
+        ├── netstat.jpg             Saida de comando solicitado pelo hermes
+        ├── tasklist.jpg            Saida de comando solicitado pelo hermes
+        └── firewall_config.txt     Status analizado pelo hermes
 ```
 
 ---

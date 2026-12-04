@@ -1,0 +1,53 @@
+
+Perfil do Dom¡nio Configura‡oes: 
+----------------------------------------------------------------------
+Estado                                Ligado
+Diretiva de Firewall                  BlockInbound,AllowOutbound
+LocalFirewallRules                    N/D (apenas reposit¢rio GPO)
+LocalConSecRules                      N/D (apenas reposit¢rio GPO)
+InboundUserNotification               Habilitar
+RemoteManagement                      Desabilitar
+UnicastResponseToMulticast            Habilitar
+
+Registrando em log:
+LogAllowedConnections                 Desabilitar
+LogDroppedConnections                 Desabilitar
+FileName                              %systemroot%\system32\LogFiles\Firewall\pfirewall.log
+MaxFileSize                           4096
+
+
+Perfil Particular Configura‡oes: 
+----------------------------------------------------------------------
+Estado                                Ligado
+Diretiva de Firewall                  BlockInbound,AllowOutbound
+LocalFirewallRules                    N/D (apenas reposit¢rio GPO)
+LocalConSecRules                      N/D (apenas reposit¢rio GPO)
+InboundUserNotification               Habilitar
+RemoteManagement                      Desabilitar
+UnicastResponseToMulticast            Habilitar
+
+Registrando em log:
+LogAllowedConnections                 Desabilitar
+LogDroppedConnections                 Desabilitar
+FileName                              %systemroot%\system32\LogFiles\Firewall\pfirewall.log
+MaxFileSize                           4096
+
+
+Perfil P£blico Configura‡oes: 
+----------------------------------------------------------------------
+Estado                                Ligado
+Diretiva de Firewall                  BlockInbound,AllowOutbound
+LocalFirewallRules                    N/D (apenas reposit¢rio GPO)
+LocalConSecRules                      N/D (apenas reposit¢rio GPO)
+InboundUserNotification               Habilitar
+RemoteManagement                      Desabilitar
+UnicastResponseToMulticast            Habilitar
+
+Registrando em log:
+LogAllowedConnections                 Desabilitar
+LogDroppedConnections                 Desabilitar
+FileName                              %systemroot%\system32\LogFiles\Firewall\pfirewall.log
+MaxFileSize                           4096
+
+Ok.
+
